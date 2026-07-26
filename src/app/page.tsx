@@ -13,8 +13,8 @@ export default function HomePage() {
             Preparador de entrevistas con IA, streaming y analitica real.
           </h1>
           <p className="max-w-2xl text-lg leading-8 text-slate-600">
-            Diseñado para impresionar a reclutadores tecnicos: Next.js App Router, TanStack Query v5,
-            Vercel AI SDK, Prisma y una UX lista para escalar.
+            Diseñado para practicar y recibir feedback con IA en tiempo real, de forma clara y útil para mejorar
+            en cada entrevista.
           </p>
           <div className="flex flex-wrap gap-3">
             <Link
